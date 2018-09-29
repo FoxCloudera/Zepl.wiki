@@ -54,6 +54,15 @@ Customers:
 
 Market Strategy:
 
+High Lights:
+Sharing Notebooks 
+
+Limitation:
+Limited to Scala
+Only limited to Spark Applications
+
+
+
 
 References
 
