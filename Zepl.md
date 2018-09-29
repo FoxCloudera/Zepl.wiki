@@ -1,23 +1,9 @@
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Zepl
 ## (Documentation and Research)
 
 ### Bill Fox 
 ### Zepl Introduction:
-
 
 
 Overview: 
@@ -30,9 +16,9 @@ Zepl is a commercial company headquartered in San Carlos. Starting in 2011 known
 Zepl(2016) 
 
 
-# Pricing Tier 
-# Zepl has three pricing tiers 
-## 1.Individual - (Free Forever) (Email Support)
+### Pricing Tier 
+### Zepl has three pricing tiers 
+### 1.Individual - (Free Forever) (Email Support)
 * Create and Run Notebooks
 * Connect to External Databases
 * Multi Notebook format Support
@@ -40,7 +26,7 @@ Zepl(2016)
 * Create and Share Privately
 * Premium Charting Libraries
 
-## 2. Teams -  Collaborative Workspace - $60.00 a month (Email Support)
+### 2. Teams -  Collaborative Workspace - $60.00 a month (Email Support)
 * Create and Run Notebooks
 * Connect to External Databases
 * Multi Notebook format Support
@@ -51,7 +37,7 @@ Zepl(2016)
 * Resource Management View history and manage resource access
 * Expanded Compute Resources Small to large resource sizes
 
-## Enterprise - Private Cloud Deployment - Call to get pricing
+### Enterprise - Private Cloud Deployment - Call to get pricing
 * Create and Run Notebooks
 * Connect to External Databases
 * Multi Notebook format Support
